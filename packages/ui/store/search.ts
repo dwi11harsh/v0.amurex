@@ -15,7 +15,7 @@ interface SearchState {
   setIsSearchInitiated: (value: boolean) => void;
   setSourceTime: (value: number | null) => void;
   setCompletionTime: (value: number | null) => void;
-  setSearchResult: (value: SearchResult | null) => void;
+  setSearchResult: (value: SearchResult | null | any) => void; // TODO: remove any from here
 }
 
 export const useSearchStore = create<SearchState>((set) => ({

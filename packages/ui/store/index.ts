@@ -8,3 +8,4 @@ export * from "./hasGmail";
 export * from "./session";
 export * from "./search";
 export * from "./connections";
+export * from "./suggestedPrompts";

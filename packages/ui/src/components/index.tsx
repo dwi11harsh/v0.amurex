@@ -9,3 +9,9 @@ export * from "./NoteEditor";
 export * from "./star-button";
 export * from "./OnboardingFlow";
 export * from "./NewComp";
+
+// lib
+// Supabase Client
+export * from "../lib/supabaseClient";
+// cn function
+export * from "../lib/utils";

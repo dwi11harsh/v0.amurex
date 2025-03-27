@@ -18,8 +18,7 @@
     "postcss": "^8",
     "postcss-load-config": "^6",
     "tailwindcss": "catalog:",
-    "typescript": "catalog:",
-    "@repo/types": "workspace:*"
+    "typescript": "catalog:"
   },
   "dependencies": {
     "@phosphor-icons/react": "^2.1.7",
@@ -29,6 +28,8 @@
     "framer-motion": "^12.5.0",
     "lucide-react": "catalog:",
     "next": "14.2.8",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
     "tailwind-merge": "^2.3.0",
     "tailwindcss-animate": "^1.0.7"
   },
