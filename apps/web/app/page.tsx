@@ -1,3 +1,4 @@
+"use client";
 import { Navbar, Searchbar, NoteEditor } from "@repo/ui/components";
 import localFont from "next/font/local";
 
@@ -7,6 +8,7 @@ const louizeFont = localFont({
 });
 
 const Page = () => {
+  console.log("env code", process.env.NEXT_PUBLIC_VERCEL_ENV);
   return (
     <>
       <Navbar />

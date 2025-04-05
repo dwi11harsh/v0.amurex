@@ -8,10 +8,18 @@ export * from "./Searchbar";
 export * from "./NoteEditor";
 export * from "./star-button";
 export * from "./OnboardingFlow";
-export * from "./NewComp";
+export * from "./CheckEnables";
+export * from "./InputArea";
+export * from "./SuggestedPrompts";
+export * from "./Query";
+export * from "./GPT";
+export * from "./Sources";
+export * from "./SearchResultComp";
 
 // lib
 // Supabase Client
 export * from "../lib/supabaseClient";
 // cn function
 export * from "../lib/utils";
+
+export const BASE_URL_BACKEND = "https://api.amurex.ai";
